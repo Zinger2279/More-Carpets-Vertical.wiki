@@ -1,0 +1,31 @@
+# White
+
+# Light Gray
+
+# Gray
+
+# Black
+
+# Brown
+
+# Red
+
+# Orange
+
+# Yellow
+
+# Lime
+
+# Green
+
+# Cyan
+
+# Light Blue
+
+# Blue
+
+# Purple
+
+# Magenta
+
+# Pink
